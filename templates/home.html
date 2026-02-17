@@ -5,37 +5,75 @@
 {% block content %}
 <div class="row">
     <div class="col-md-8">
-        <h1>Welcome to Bible Tracker</h1>
-        <p class="lead">Track your daily Bible reading progress and stay consistent with your spiritual journey.</p>
+        <!-- Hero Section -->
+        <div class="jumbotron bg-primary text-white p-5 rounded-3 mb-4">
+            <h1 class="display-4">Welcome to Bible Tracker</h1>
+            <p class="lead">Track your daily Bible reading progress and stay consistent with your spiritual journey.</p>
+            <hr class="my-4 border-white">
+            <p>Start today and build a lasting habit of daily Scripture reading.</p>
+            <a class="btn btn-light btn-lg" href="#" role="button">
+                <i class="bi bi-plus-circle"></i> Log Reading
+            </a>
+        </div>
         
-        <div class="card mt-4">
-            <div class="card-header">
-                <h3>Today's Reading</h3>
+        <!-- Today's Reading Card -->
+        <div class="card shadow-sm mb-4">
+            <div class="card-header bg-success text-white">
+                <h3 class="mb-0"><i class="bi bi-calendar-day"></i> Today's Reading</h3>
             </div>
             <div class="card-body">
-                <p>No reading recorded for today. Start your reading journey!</p>
-                <button class="btn btn-primary">Log Reading</button>
+                <div class="row align-items-center">
+                    <div class="col-md-8">
+                        <p class="mb-0">No reading recorded for today. Start your reading journey!</p>
+                    </div>
+                    <div class="col-md-4 text-md-end">
+                        <button class="btn btn-primary">
+                            <i class="bi bi-book"></i> Log Reading
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Recent Activity -->
+        <div class="card shadow-sm">
+            <div class="card-header">
+                <h4><i class="bi bi-clock-history"></i> Recent Activity</h4>
+            </div>
+            <div class="card-body">
+                <p class="text-muted">No recent reading activity.</p>
             </div>
         </div>
     </div>
     
     <div class="col-md-4">
-        <div class="card">
-            <div class="card-header">
-                <h4>Progress Overview</h4>
+        <!-- Progress Overview Card -->
+        <div class="card shadow-sm mb-4">
+            <div class="card-header bg-info text-white">
+                <h4 class="mb-0"><i class="bi bi-graph-up"></i> Progress Overview</h4>
             </div>
             <div class="card-body">
                 <div class="mb-3">
-                    <strong>Days Read This Month:</strong> 0
+                    <div class="d-flex justify-content-between align-items-center">
+                        <strong>Days Read This Month:</strong>
+                        <span class="badge bg-primary rounded-pill">0</span>
+                    </div>
                 </div>
+                
                 <div class="mb-3">
-                    <strong>Current Streak:</strong> 0 days
+                    <div class="d-flex justify-content-between align-items-center">
+                        <strong>Current Streak:</strong>
+                        <span class="badge bg-success rounded-pill">0 days</span>
+                    </div>
                 </div>
+                
                 <div class="mb-3">
-                    <strong>Books Completed:</strong> 0/66
+                    <div class="d-flex justify-content-between align-items-center">
+                        <strong>Books Completed:</strong>
+                        <span class="badge bg-warning text-dark rounded-pill">0/66</span>
+                    </div>
                 </div>
             </div>
         </div>
     </div>
-</div>
 {% endblock %}
